@@ -1,0 +1,16 @@
+{
+  "id": "dirt_clump",
+  "displayName": "Комок земли",
+  "description": "На него можно посадить растение",
+  "type": "resource",
+  "rarity": "common",
+  "maxStack": 99,
+  "sprite": {
+    "path": "assets/items/dirt.png",
+    "width": 32,
+    "height": 32
+  },
+  "placement": {
+    "becomesBlockId": "dirt"
+  }
+}

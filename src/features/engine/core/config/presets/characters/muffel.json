@@ -1,0 +1,28 @@
+{
+  "id": "muffel",
+  "displayName": "Волшебник",
+  "type": "npc",
+  "stats": {
+    "maxHealth": 100,
+    "speed": 2,
+    "jumpHeight": 7
+  },
+  "interaction": {
+    "pickupRange": 50,
+    "buildRange": 70,
+    "attackRange": 60
+  },
+  "sprite": {
+    "path": "src/app/assets/players/default.png",
+    "width": 64,
+    "height": 64
+  },
+  "collider": {
+    "type": "box",
+    "width": 64,
+    "height": 64
+  },
+  "inventory": {
+    "size": 1
+  }
+}

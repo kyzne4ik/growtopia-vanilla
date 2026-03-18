@@ -1,0 +1,13 @@
+{
+  "id": "brick",
+  "displayName": "Кирпич",
+  "description": "Из него можно строить дома",
+  "type": "resource",
+  "rarity": "common",
+  "maxStack": 99,
+  "sprite": {
+    "path": "assets/items/brick.png",
+    "width": 32,
+    "height": 32
+  }
+}

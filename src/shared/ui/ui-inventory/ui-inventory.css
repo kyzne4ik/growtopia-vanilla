@@ -1,0 +1,30 @@
+:host {
+    position: absolute;
+    width: 30vw;
+    top: 0;
+    right: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    position: relative;
+    justify-content: center;
+    background-color: darkolivegreen;
+}
+
+.slots {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+    overflow: scroll;
+}
+
+button {
+    position: absolute;
+    top: 0;
+    transform: translateY(-100%);
+    cursor: pointer;
+}

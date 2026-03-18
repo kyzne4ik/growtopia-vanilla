@@ -1,0 +1,24 @@
+{
+  "id": "sand",
+  "displayName": "Песок",
+  "type": "sand",
+  "category": "foreground",
+  "durability": 100,
+  "drops": [
+    {
+      "itemId": "sand_item",
+      "quantity": 1,
+      "chance": 1.0
+    }
+  ],
+  "sprite": {
+    "path": "src/app/assets/blocks/sand.png",
+    "width": 64,
+    "height": 64
+  },
+  "collider": {
+    "type": "box",
+    "width": 64,
+    "height": 64
+  }
+}

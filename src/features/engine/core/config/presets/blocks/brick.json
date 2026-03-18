@@ -1,0 +1,24 @@
+{
+  "id": "brick",
+  "displayName": "Кирпич",
+  "type": "brick",
+  "category": "foreground",
+  "durability": 100,
+  "drops": [
+    {
+      "itemId": "brick_item",
+      "quantity": 1,
+      "chance": 1.0
+    }
+  ],
+  "sprite": {
+    "path": "src/app/assets/blocks/brick.png",
+    "width": 64,
+    "height": 64
+  },
+  "collider": {
+    "type": "box",
+    "width": 64,
+    "height": 64
+  }
+}

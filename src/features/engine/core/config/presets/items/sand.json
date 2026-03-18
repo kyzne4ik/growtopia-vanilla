@@ -1,0 +1,13 @@
+{
+  "id": "sand",
+  "displayName": "Песок",
+  "description": "Из него можно построить песчаный дом",
+  "type": "resource",
+  "rarity": "common",
+  "maxStack": 99,
+  "sprite": {
+    "path": "assets/items/sand.png",
+    "width": 32,
+    "height": 32
+  }
+}

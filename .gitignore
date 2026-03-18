@@ -1,5 +1,12 @@
 # IDE
 .idea/
+.zed/
 
 # packages
 node_modules/
+
+# assets
+assets/
+
+# build
+dist/
