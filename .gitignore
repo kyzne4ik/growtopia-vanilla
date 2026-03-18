@@ -5,8 +5,5 @@
 # packages
 node_modules/
 
-# assets
-assets/
-
 # build
 dist/
